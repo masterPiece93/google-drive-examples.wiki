@@ -84,5 +84,6 @@ google-drive-examples==1.0
 
 ### Benefits of using symbolic links
 
-[youtube video](https://www.youtube.com/watch?v=c6IgzwFRf5I)
-[stackoverflow answer](https://stackoverflow.com/questions/42609943/what-is-the-use-case-for-pip-install-e)
+- [youtube video](https://www.youtube.com/watch?v=c6IgzwFRf5I)
+
+- [stackoverflow answer](https://stackoverflow.com/questions/42609943/what-is-the-use-case-for-pip-install-e)
