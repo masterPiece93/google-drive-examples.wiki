@@ -1,5 +1,13 @@
 # Methods of Installing Python Package directly from Git
 
+##### Table of Contents  
+[Method 1](#method-1--with-symbolic-linking---e-)  
+
+[Method 2](#method-2--direct-url)
+
+[Method 3](#method-3--direct-url-with-tag-specification)
+
+
 ## Method 1 : with symbolic linking ( -e )
 
 - with requirements file :
