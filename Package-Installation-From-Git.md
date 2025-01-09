@@ -10,7 +10,7 @@
 
 ## Method 1 : with symbolic linking ( -e )
 
-- with requirements file :
+- within requirements file :
     ```txt
     # requirements.txt
     -e git+https://github.com/masterPiece93/google-drive-examples.git#egg=google-drive-examples
@@ -39,7 +39,7 @@ this value `7c8a56f4040e578b1dc3059a9cef321bca192cf8` in the above pip-freeze ou
 
 ## Method 2 : direct url
 
-- with requirements file :
+- within requirements file :
     ```txt
     # requirements.txt
     git+https://github.com/masterPiece93/google-drive-examples.git
@@ -62,7 +62,7 @@ google-drive-examples==1.0
 
 ## Method 3 : direct url with Tag Specification
 
-- with requirements file :
+- within requirements file :
     ```txt
     # requirements.txt
     git+https://github.com/masterPiece93/google-drive-examples.git@v1.0.0
